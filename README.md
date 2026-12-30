@@ -16,6 +16,6 @@ I value pragmatic design, clear data models, maintainable code, and solutions th
 
 ## Connect
 
-- [![LinkedIn profile](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomas-hradec-cs/)
+[![LinkedIn profile](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomas-hradec-cs/)
 
 I am building independent public examples focused on modern .NET and SQL Server. They will use synthetic data and will not include employer code or confidential details.
