@@ -1,6 +1,4 @@
-# Tomas Hradec
-
-**Software Engineer | C#/.NET | SQL Server | WPF & Blazor**
+# Hi, I'm Tomas Hradec
 
 Software engineer with 20+ years of IT experience, focused on designing, developing, and modernising business-critical applications. I combine hands-on C#/.NET development with data architecture, integrations, and end-to-end ownership, from understanding requirements through deployment and production support.
 
@@ -18,6 +16,6 @@ I value pragmatic design, clear data models, maintainable code, and solutions th
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/tomas-hradec-cs/)
+- [![LinkedIn profile](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomas-hradec-cs/)
 
 I am building independent public examples focused on modern .NET and SQL Server. They will use synthetic data and will not include employer code or confidential details.
